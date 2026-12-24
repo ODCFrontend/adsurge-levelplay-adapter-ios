@@ -13,7 +13,7 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.0.2"),
+    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.1.0"),
     .package(
       url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package.git", "9.2.0"..<"99.0.0"),
   ],
@@ -30,8 +30,8 @@ let package = Package(
     .binaryTarget(
       name: "AdSurgeADNAdapterForLevelPlay",
       url:
-        "https://github.com/ODCFrontend/adsurge-levelplay-adapter-ios/releases/download/2.0.200/AdSurgeADNAdapterForLevelPlay.zip",
-      checksum: "ebbe61673aa2bc5e3bf723eb6827e21ea98681a3be5dc48c6129bb2b85799566"
+        "https://github.com/ODCFrontend/adsurge-levelplay-adapter-ios/releases/download/2.1.0/AdSurgeADNAdapterForLevelPlay.zip",
+      checksum: "8b117b634249ce0fe26e663126e5be5feb1f208033756f9e1a04466a218bbf6e"
     ),
   ]
 )
