@@ -31,7 +31,7 @@ let package = Package(
       name: "AdSurgeADNAdapterForLevelPlay",
       url:
         "https://github.com/ODCFrontend/adsurge-levelplay-adapter-ios/releases/download/2.1.0/AdSurgeADNAdapterForLevelPlay.zip",
-      checksum: "8b117b634249ce0fe26e663126e5be5feb1f208033756f9e1a04466a218bbf6e"
+      checksum: "95a3183ef2bacb25a7438809327c97fc6ebfa94fbe55e9f44a1a74b289525436"
     ),
   ]
 )
